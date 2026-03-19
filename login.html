@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | Prime Studio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="index.html"><div class="brand-mark">P</div><div class="brand-text"><strong>Prime Studio</strong><span>Art • English • Global Community</span></div></a>
+        <button class="nav-toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+        <nav class="site-nav">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="dashboard.html">Dashboard</a>
+          <a href="chat.html">Chat</a>
+          <a href="crossword.html">Crossword</a>
+          <a href="progress.html">Progress</a>
+          <a class="nav-cta active" href="login.html">Login</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div class="section-inner auth-grid">
+          <article class="auth-card">
+            <span class="eyebrow">Authentication prototype</span>
+            <h2>Welcome back</h2>
+            <p>This version is visual only. Later, this form can connect directly to Firebase Authentication.</p>
+
+            <form class="form-grid" data-login-form>
+              <label>
+                Email address
+                <input type="email" placeholder="student@example.com">
+              </label>
+              <label>
+                Password
+                <input type="password" placeholder="Enter password">
+              </label>
+              <div class="inline-actions">
+                <button class="button button-primary" type="submit">Log in</button>
+                <button class="button button-secondary" type="button">Create account</button>
+              </div>
+            </form>
+            <p class="muted" data-login-message>Prototype message area</p>
+          </article>
+
+          <article class="auth-card">
+            <span class="eyebrow">Future social options</span>
+            <h2>Optional sign-in methods</h2>
+            <p>These are placeholders for now. Email login is still the smartest v1 option, but you can add social providers later.</p>
+            <div class="social-grid">
+              <button class="social-btn" type="button">Discord</button>
+              <button class="social-btn" type="button">YouTube / Google</button>
+              <button class="social-btn" type="button">Instagram</button>
+              <button class="social-btn" type="button">Reddit</button>
+            </div>
+            <div class="tag-row">
+              <span class="tag">Best first step: email login</span>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <p>© <span id="year"></span> Prime Studio prototype</p>
+        <div class="footer-links"><a href="dashboard.html">Dashboard</a><a href="chat.html">Chat</a></div>
+      </div>
+    </footer>
+  </div>
+  <script src="js/main.js"></script>
+</body>
+</html>

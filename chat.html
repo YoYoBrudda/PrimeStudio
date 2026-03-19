@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Community Chat | Prime Studio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="index.html"><div class="brand-mark">P</div><div class="brand-text"><strong>Prime Studio</strong><span>Art • English • Global Community</span></div></a>
+        <button class="nav-toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+        <nav class="site-nav">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="dashboard.html">Dashboard</a>
+          <a class="active" href="chat.html">Chat</a>
+          <a href="crossword.html">Crossword</a>
+          <a href="progress.html">Progress</a>
+          <a class="nav-cta" href="login.html">Login</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div class="section-inner chat-grid">
+          <article class="chat-box">
+            <div class="chat-toolbar">
+              <div>
+                <span class="eyebrow">Global room prototype</span>
+                <h2>Student community chat</h2>
+              </div>
+              <span class="kbd">Login required later</span>
+            </div>
+
+            <div class="chat-window">
+              <div class="message">
+                <strong>Ana • Level 2</strong>
+                <div>Hello everyone! Today I learned the word “curious.”</div>
+              </div>
+              <div class="message self">
+                <strong>You • Level 3</strong>
+                <div>Nice! I used “curious” in a sentence during class.</div>
+              </div>
+              <div class="message">
+                <strong>Prime</strong>
+                <div>Great work — remember to help each other and keep the room kind and supportive.</div>
+              </div>
+            </div>
+
+            <form class="chat-compose" data-chat-form>
+              <textarea placeholder="Write a message to the community..."></textarea>
+              <button class="button button-primary" type="submit">Send message</button>
+            </form>
+            <p class="muted" data-chat-message>Prototype only: this page is ready for future Firestore integration.</p>
+          </article>
+
+          <aside class="checklist">
+            <span class="eyebrow">Recommended rules</span>
+            <h2>How to keep it safe</h2>
+            <ul>
+              <li>Only allow chatting while logged in.</li>
+              <li>Store username, message, level, and timestamp.</li>
+              <li>Keep one room at first, then add level-based rooms later if needed.</li>
+              <li>Post simple community rules at the top of the page.</li>
+            </ul>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <p>© <span id="year"></span> Prime Studio prototype</p>
+        <div class="footer-links"><a href="dashboard.html">Dashboard</a><a href="login.html">Login</a></div>
+      </div>
+    </footer>
+  </div>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+{
+  "Level_1": [
+    {"word": "clear", "definition": "easy to understand", "hint": "not confusing"},
+    {"word": "speak", "definition": "to talk using your voice", "hint": "what you do in conversation"}
+  ],
+  "Level_2": [
+    {"word": "curious", "definition": "wanting to know more", "hint": "interested and eager"}
+  ],
+  "Level_3": [
+    {"word": "express", "definition": "to communicate a thought or feeling", "hint": "say or show clearly"}
+  ],
+  "Level_4": [
+    {"word": "interpret", "definition": "to explain the meaning of something", "hint": "understand and explain"}
+  ],
+  "Level_5": [
+    {"word": "articulate", "definition": "able to express ideas clearly and effectively", "hint": "clear and polished speaker"}
+  ]
+}

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Crossword | Prime Studio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="index.html"><div class="brand-mark">P</div><div class="brand-text"><strong>Prime Studio</strong><span>Art • English • Global Community</span></div></a>
+        <button class="nav-toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+        <nav class="site-nav">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="dashboard.html">Dashboard</a>
+          <a href="chat.html">Chat</a>
+          <a class="active" href="crossword.html">Crossword</a>
+          <a href="progress.html">Progress</a>
+          <a class="nav-cta" href="login.html">Login</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div class="section-inner crossword-grid">
+          <article class="crossword-box">
+            <div class="crossword-toolbar">
+              <div>
+                <span class="eyebrow">Game prototype</span>
+                <h2>Level-based vocabulary crossword</h2>
+              </div>
+              <select>
+                <option>Level 1</option>
+                <option>Level 2</option>
+                <option>Level 3</option>
+                <option>Level 4</option>
+                <option>Level 5</option>
+              </select>
+            </div>
+
+            <div class="crossword-board" aria-label="Crossword prototype grid">
+              <div class="cell">c</div><div class="cell">l</div><div class="cell">e</div><div class="cell">a</div><div class="cell">r</div><div class="cell block"></div><div class="cell block"></div><div class="cell block"></div>
+              <div class="cell block"></div><div class="cell block"></div><div class="cell">r</div><div class="cell block"></div><div class="cell block"></div><div class="cell block"></div><div class="cell block"></div><div class="cell block"></div>
+              <div class="cell">s</div><div class="cell">p</div><div class="cell">e</div><div class="cell">a</div><div class="cell">k</div><div class="cell block"></div><div class="cell">a</div><div class="cell block"></div>
+              <div class="cell block"></div><div class="cell block"></div><div class="cell">a</div><div class="cell block"></div><div class="cell block"></div><div class="cell block"></div><div class="cell">r</div><div class="cell block"></div>
+              <div class="cell">w</div><div class="cell">o</div><div class="cell">r</div><div class="cell">d</div><div class="cell block"></div><div class="cell block"></div><div class="cell">t</div><div class="cell block"></div>
+              <div class="cell block"></div><div class="cell block"></div><div class="cell block"></div><div class="cell block"></div><div class="cell block"></div><div class="cell block"></div><div class="cell block"></div><div class="cell block"></div>
+              <div class="cell block"></div><div class="cell block"></div><div class="cell block"></div><div class="cell block"></div><div class="cell block"></div><div class="cell block"></div><div class="cell block"></div><div class="cell block"></div>
+              <div class="cell block"></div><div class="cell block"></div><div class="cell block"></div><div class="cell block"></div><div class="cell block"></div><div class="cell block"></div><div class="cell block"></div><div class="cell block"></div>
+            </div>
+
+            <div class="inline-actions" style="margin-top:1rem;">
+              <button class="button button-primary" type="button">Check answers</button>
+              <button class="button button-secondary" type="button">New puzzle</button>
+            </div>
+          </article>
+
+          <aside class="clue-box">
+            <span class="eyebrow">Clues prototype</span>
+            <h2>Sample clue list</h2>
+            <ol>
+              <li>A word meaning easy to see through or understand.</li>
+              <li>To talk using your voice.</li>
+              <li>A unit of language with meaning.</li>
+            </ol>
+            <p class="muted">For v1, you could begin with a simpler word-matching game before building full crossword generation.</p>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <p>© <span id="year"></span> Prime Studio prototype</p>
+        <div class="footer-links"><a href="dashboard.html">Dashboard</a><a href="progress.html">Progress</a></div>
+      </div>
+    </footer>
+  </div>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard | Prime Studio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="index.html"><div class="brand-mark">P</div><div class="brand-text"><strong>Prime Studio</strong><span>Art • English • Global Community</span></div></a>
+        <button class="nav-toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+        <nav class="site-nav">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a class="active" href="dashboard.html">Dashboard</a>
+          <a href="chat.html">Chat</a>
+          <a href="crossword.html">Crossword</a>
+          <a href="progress.html">Progress</a>
+          <a class="nav-cta" href="login.html">Login</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div class="section-inner">
+          <div class="page-hero-card">
+            <span class="eyebrow">Student hub prototype</span>
+            <h1>Choose a level and continue learning.</h1>
+            <p data-level-output>Use this page as the logged-in landing area once authentication is added.</p>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="section-inner">
+          <div class="section-title">
+            <div>
+              <span class="eyebrow">Levels 1–5</span>
+              <h2>Beginner-friendly layout</h2>
+            </div>
+          </div>
+
+          <div class="dashboard-grid">
+            <article class="level-card">
+              <h3>Level 1</h3>
+              <p>Start with simple words, daily phrases, and visual hints.</p>
+              <button class="button button-primary" type="button" data-level="1">Select level</button>
+            </article>
+            <article class="level-card">
+              <h3>Level 2</h3>
+              <p>Build confidence with short conversations and expanded vocabulary.</p>
+              <button class="button button-primary" type="button" data-level="2">Select level</button>
+            </article>
+            <article class="level-card">
+              <h3>Level 3</h3>
+              <p>Practice more nuanced definitions and everyday reading comprehension.</p>
+              <button class="button button-primary" type="button" data-level="3">Select level</button>
+            </article>
+            <article class="level-card">
+              <h3>Level 4</h3>
+              <p>Push into richer vocabulary, longer clues, and more independence.</p>
+              <button class="button button-primary" type="button" data-level="4">Select level</button>
+            </article>
+            <article class="level-card">
+              <h3>Level 5</h3>
+              <p>Challenge fluent learners with stronger vocabulary and strategy-based review.</p>
+              <button class="button button-primary" type="button" data-level="5">Select level</button>
+            </article>
+            <article class="level-card">
+              <h3>Quick links</h3>
+              <p>Once a level is chosen, point students into the chat room, word game, and progress page.</p>
+              <div class="inline-actions">
+                <a class="button button-secondary" href="chat.html">Chat</a>
+                <a class="button button-secondary" href="crossword.html">Crossword</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <p>© <span id="year"></span> Prime Studio prototype</p>
+        <div class="footer-links"><a href="progress.html">Progress</a><a href="crossword.html">Crossword</a></div>
+      </div>
+    </footer>
+  </div>
+  <script src="js/main.js"></script>
+</body>
+</html>
